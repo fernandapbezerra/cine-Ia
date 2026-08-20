@@ -13,13 +13,13 @@
     </header>
 <!--Área de configuração da API-->
 <section class="config"> 
-     <h2>1.Configiure sua conexão com a Azure</h2>
+     <h2>1.Configure sua conexão com a Azure</h2>
      <label for="endpoint">Endpoint do recurso</label>
      <input type="text" id="endpoint" placeholder="https://seu-recurso.openai.azure.com">
      <label for="deployment">Nome do deployment</label>
      <input type="text" id="deployment" placeholder="gpt-5">
      <label for="apikey">Chave da API</label>
-     <input type="password" id="apikey" placeholder="Cole sua chave aqui">
+     <input type="password" id="apiKey" placeholder="Cole sua chave aqui">
      <button id="btnSalvar">Salvar configuração</button>
      <span id="statusConfig"></span>
 </section>
@@ -33,10 +33,11 @@
             (ação,comédia,suspense...)? Que eu te indico algo para ver.
         </div>
      </div>
-     <form id="form-chat" class="form-chat">
+     <form id="formChat" class="form-chat">
         <input type="text" id="campoMensagem" placeholder="Ex: Quero algo parecido com Stranger Things" autocomplete="off">
         <button type="submit">Enviar</button>
      </form>
 </section>
+ <script src="script.js"></script>
 </body>
 </html>
