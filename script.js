@@ -33,8 +33,8 @@ btnSalvar.addEventListener('click', () => {
         statusConfig.textContent = 'Preencha o Endpoint, o Deployment e a API Key.';
         return;
     }
-    //Verificar se o endpoint possui o formato esperado:
-    if (!config.endpoint.includes('/openai/v1/reponses')) {
+    // Verificar se o endpoint possui o formato esperado:
+    if (!config.endpoint.includes('/openai/v1/responses')) {
         statusConfig.textContent = 'O endpoint deve terminar com /openai/v1/responses.';
         return;
     }
